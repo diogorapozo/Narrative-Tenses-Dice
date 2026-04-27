@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Narrative Tenses: Story Creation</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <button id="contrast-toggle" class="contrast-btn">🌓 Dark Mode</button>
+    
+    <div class="main-container">
+        <header>
+            <h1>NARRATIVE TENSES</h1>
+            <hr>
+            <h2>Story Creation Activity</h2>
+        </header>
+
+        <div class="student-info">
+            <input type="text" id="student-name" placeholder="Student Name" autocomplete="off">
+        </div>
+
+        <div class="instructions-clean">
+            <p><strong>Step 1:</strong> Use the embedded Story Dice below to generate ideas.<br>
+            <strong>Step 2:</strong> Review the Narrative Tenses guide.<br>
+            <strong>Step 3:</strong> Write your story line by line, selecting the main narrative tense used in each sentence.<br>
+            <strong>Step 4:</strong> Check your grammar and send to the teacher!</p>
+        </div>
+
+        <div class="guide-container">
+            <img src="https://www.dropbox.com/scl/fi/nsqi8o880alu796428zbu/unnamed.png?rlkey=dru88un8aqni8pokm7p0i9nm7&st=c19vu1ns&raw=1" alt="Narrative Tenses Guide" class="guide-img">
+        </div>
+
+        <div class="iframe-container">
+            <iframe src="https://davebirss.com/storydice/" title="Dave Birss Story Dice" class="story-dice-frame"></iframe>
+        </div>
+
+        <div class="notebook">
+            <div class="notebook-line">
+                <span class="line-num">1.</span>
+                <textarea class="sentence-input" data-index="0" placeholder="Start your story here..." rows="1"></textarea>
+                <select class="tense-select" data-index="0">
+                    <option value="">Tense...</option>
+                    <option value="Past Simple">Past Simple</option>
+                    <option value="Past Continuous">Past Continuous</option>
+                    <option value="Past Perfect">Past Perfect</option>
+                    <option value="Past Perfect Continuous">Past Perfect Continuous</option>
+                </select>
+                <button class="check-btn">Check</button>
+                <button class="edit-btn" style="display: none;" title="Edit sentence">✏️ Edit</button>
+                <span class="feedback"></span>
+            </div>
+            <div class="notebook-line">
+                <span class="line-num">2.</span>
+                <textarea class="sentence-input" data-index="1" placeholder="Continue the story..." rows="1"></textarea>
+                <select class="tense-select" data-index="1">
+                    <option value="">Tense...</option>
+                    <option value="Past Simple">Past Simple</option>
+                    <option value="Past Continuous">Past Continuous</option>
+                    <option value="Past Perfect">Past Perfect</option>
+                    <option value="Past Perfect Continuous">Past Perfect Continuous</option>
+                </select>
+                <button class="check-btn">Check</button>
+                <button class="edit-btn" style="display: none;" title="Edit sentence">✏️ Edit</button>
+                <span class="feedback"></span>
+            </div>
+            <div class="notebook-line">
+                <span class="line-num">3.</span>
+                <textarea class="sentence-input" data-index="2" placeholder="What happened next?..." rows="1"></textarea>
+                <select class="tense-select" data-index="2">
+                    <option value="">Tense...</option>
+                    <option value="Past Simple">Past Simple</option>
+                    <option value="Past Continuous">Past Continuous</option>
+                    <option value="Past Perfect">Past Perfect</option>
+                    <option value="Past Perfect Continuous">Past Perfect Continuous</option>
+                </select>
+                <button class="check-btn">Check</button>
+                <button class="edit-btn" style="display: none;" title="Edit sentence">✏️ Edit</button>
+                <span class="feedback"></span>
+            </div>
+            <div class="notebook-line">
+                <span class="line-num">4.</span>
+                <textarea class="sentence-input" data-index="3" placeholder="Meanwhile..." rows="1"></textarea>
+                <select class="tense-select" data-index="3">
+                    <option value="">Tense...</option>
+                    <option value="Past Simple">Past Simple</option>
+                    <option value="Past Continuous">Past Continuous</option>
+                    <option value="Past Perfect">Past Perfect</option>
+                    <option value="Past Perfect Continuous">Past Perfect Continuous</option>
+                </select>
+                <button class="check-btn">Check</button>
+                <button class="edit-btn" style="display: none;" title="Edit sentence">✏️ Edit</button>
+                <span class="feedback"></span>
+            </div>
+            <div class="notebook-line">
+                <span class="line-num">5.</span>
+                <textarea class="sentence-input" data-index="4" placeholder="Before that..." rows="1"></textarea>
+                <select class="tense-select" data-index="4">
+                    <option value="">Tense...</option>
+                    <option value="Past Simple">Past Simple</option>
+                    <option value="Past Continuous">Past Continuous</option>
+                    <option value="Past Perfect">Past Perfect</option>
+                    <option value="Past Perfect Continuous">Past Perfect Continuous</option>
+                </select>
+                <button class="check-btn">Check</button>
+                <button class="edit-btn" style="display: none;" title="Edit sentence">✏️ Edit</button>
+                <span class="feedback"></span>
+            </div>
+            <div class="notebook-line">
+                <span class="line-num">6.</span>
+                <textarea class="sentence-input" data-index="5" placeholder="Then..." rows="1"></textarea>
+                <select class="tense-select" data-index="5">
+                    <option value="">Tense...</option>
+                    <option value="Past Simple">Past Simple</option>
+                    <option value="Past Continuous">Past Continuous</option>
+                    <option value="Past Perfect">Past Perfect</option>
+                    <option value="Past Perfect Continuous">Past Perfect Continuous</option>
+                </select>
+                <button class="check-btn">Check</button>
+                <button class="edit-btn" style="display: none;" title="Edit sentence">✏️ Edit</button>
+                <span class="feedback"></span>
+            </div>
+            <div class="notebook-line">
+                <span class="line-num">7.</span>
+                <textarea class="sentence-input" data-index="6" placeholder="Finally..." rows="1"></textarea>
+                <select class="tense-select" data-index="6">
+                    <option value="">Tense...</option>
+                    <option value="Past Simple">Past Simple</option>
+                    <option value="Past Continuous">Past Continuous</option>
+                    <option value="Past Perfect">Past Perfect</option>
+                    <option value="Past Perfect Continuous">Past Perfect Continuous</option>
+                </select>
+                <button class="check-btn">Check</button>
+                <button class="edit-btn" style="display: none;" title="Edit sentence">✏️ Edit</button>
+                <span class="feedback"></span>
+            </div>
+            
+            <div class="submit-section">
+                <button id="reset-btn">Start Over</button>
+                <button id="send-btn">Send story to teacher</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
